@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="25dp"
+    tools:context=".LoginActivity"
+    tools:layout_editor_absoluteY="81dp"
+    tools:layout_editor_absoluteX="0dp">
+
+    <EditText
+        android:id="@+id/firstname"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:inputType="text"
+        android:ems="10"
+        android:hint="Firstname" />
+
+    <EditText
+        android:id="@+id/middlename"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/firstname"
+        android:inputType="text"
+        android:ems="10"
+        android:hint="middlename" />
+
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/middlename"
+        android:inputType="textEmailAddress"
+        android:ems="10"
+        android:hint="Email" />
+
+    <EditText
+        android:id="@+id/cbeaccount"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/etEmail"
+        android:inputType="text"
+        android:ems="10"
+        android:hint="CBE acount number" />
+
+    <EditText
+        android:id="@+id/phonenumber"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/cbeaccount"
+        android:inputType="phone"
+        android:ems="10"
+        android:hint="Phone number" />
+
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/phonenumber"
+        android:ems="10"
+        android:hint="Enter New Password"
+        android:inputType="textPassword" />
+    <EditText
+        android:id="@+id/etPassword2"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/etPassword"
+        android:ems="10"
+        android:hint="Enter New Password Again"
+        android:inputType="textPassword" />
+    <Button
+        android:id="@+id/btsignup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/etPassword2"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:text="Signup" />
+
+</RelativeLayout>
